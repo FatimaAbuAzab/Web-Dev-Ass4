@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal CV | Fatima Abu Azab</title>
+
+    <style>
+        /* ===== 0. Universal box-sizing (as in the video) ===== */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* ===== 1. Global styles (body, fonts, colors) ===== */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #1e293b;
+            background-color: #f4f6f9;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* ===== 2. Header (white card, top border, shadow, image, name, nav) ===== */
+        header {
+            text-align: center;
+            background-color: #ffffff;
+            color: #1e293b;
+            padding: 25px 20px;
+            border-radius: 10px;
+            border: 1px solid #dde3ea;
+            border-top: 5px solid #0a1f4d;
+            box-shadow: 0 10px 26px rgba(10, 31, 77, 0.14);
+        }
+
+        header img {
+            border-radius: 50%;
+            border: 3px solid #0f766e;
+            box-shadow: 0 8px 18px rgba(10, 31, 77, 0.2);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        header img:hover {
+            transform: translateY(-3px) scale(1.04);
+            box-shadow: 0 12px 24px rgba(10, 31, 77, 0.3);
+        }
+
+        header h1 {
+            margin: 12px 0 8px;
+            font-size: 2.2em;
+            letter-spacing: 1px;
+            color: #0a1f4d;
+        }
+
+        /* ===== 3. Links: unified color across link & visited ===== */
+        a:link,
+        a:visited {
+            color: #0a1f4d;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s ease, transform 0.2s ease;
+        }
+
+        a:hover,
+        a:active {
+            color: #0f766e;
+            text-decoration: underline;
+        }
+
+        a:focus {
+            outline: 2px solid #0f766e;
+            outline-offset: 2px;
+            border-radius: 3px;
+        }
+
+        header a {
+            display: inline-block;
+        }
+
+        header a:link,
+        header a:visited {
+            color: #0a1f4d;
+            font-weight: bold;
+            padding: 0 6px;
+        }
+
+        header a:hover,
+        header a:focus {
+            color: #0f766e;
+            transform: translateY(-2px);
+        }
+
+        /* ===== 4. Headings ===== */
+        h2 {
+            color: #0a1f4d;
+            border-bottom: 3px solid #16c6e2;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #0a1f4d;
+            margin-bottom: 5px;
+        }
+
+        /* ===== 5. Sections & Footer (white cards) ===== */
+        section,
+        footer {
+            background-color: #ffffff;
+            color: #1e293b;
+            padding: 20px 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border: 1px solid #dde3ea;
+            box-shadow: 0 6px 18px rgba(10, 31, 77, 0.09);
+        }
+
+        hr {
+            display: none;
+        }
+
+        /* ===== 6. Highlight, strong text ===== */
+        mark {
+            background-color: #cffafe;
+            color: #0a1f4d;
+            border: 1px solid #67e8f9;
+            padding: 2px 7px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        strong {
+            color: #0a1f4d;
+        }
+
+        /* ===== 7. Table ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #c9d3de;
+            padding: 10px 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #0a1f4d;
+            color: #ffffff;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        tbody tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        /* ===== 8. Lists ===== */
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* ===== 9. Footer ===== */
+        footer h2 {
+            margin-top: 0;
+        }
+
+        footer small {
+            color: #475569;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header: image inside link, heading with top id, and navigation links -->
+    <header>
+        <a href="index.html">
+            <img src="images/avatar.jpg" alt="Minimal geometric profile emblem for Fatima Abu Azab" width="120" height="120">
+        </a>
+        <h1 id="top">Fatima Abu Azab</h1>
+        <p>
+            <a href="#summary">Summary</a> |
+            <a href="#education">Education</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#contact">Contact</a>
+        </p>
+    </header>
+
+    <hr>
+
+    <!-- Summary section highlighting Software Engineering and Artificial Intelligence -->
+    <section id="summary">
+        <h2>Summary</h2>
+        <p>
+            Smart Systems and Computer Engineering student with a current focus on
+            <strong>software development</strong> and <strong>problem solving</strong>.
+        </p>
+        <p>
+            Core focus: <mark>Software Engineering &amp; Artificial Intelligence</mark><br>
+            University: Al-Aqsa University
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- Education table -->
+    <section id="education">
+        <h2>Education &amp; Training</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Institution</th>
+                    <th>Period</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>B.Sc.</strong> in Smart Systems and Computer Engineering</td>
+                    <td>Al-Aqsa University</td>
+                    <td><strong>Ongoing</strong></td>
+                </tr>
+                <tr>
+                    <td>Software Engineering Track</td>
+                    <td>ByteBloom Academy</td>
+                    <td><strong>2026</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>ICDL</strong> training</td>
+                    <td>Online</td>
+                    <td><strong>2026</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- Skills lists focused on Software Engineering and AI -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <h3>Technical Skills</h3>
+        <ul>
+            <li><strong>Software Engineering:</strong> Clean Architecture, SOLID Principles, Git &amp; GitHub, Testing, Kotlin, Java, HTML</li>
+            <li><strong>Artificial Intelligence &amp; Data:</strong> Machine Learning, Data Preprocessing, Classification, Python, Google Colab, Jupyter Notebook</li>
+        </ul>
+
+        <h3>Key Strengths</h3>
+        <ol>
+            <li><strong>Software Engineering</strong> design and maintainable code</li>
+            <li><strong>Artificial Intelligence</strong> experimentation and model evaluation</li>
+            <li><strong>Problem Solving</strong> and structured teamwork</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <!-- Projects section focused on Software Engineering and AI -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <h3>Logistics &amp; Routing Engine</h3>
+        <p>
+            <strong>Software Engineering</strong> project in <strong>Kotlin</strong> applying clean architecture,
+            modular design, and routing logic.
+        </p>
+
+        <h3>Machine Learning &amp; Classification Labs</h3>
+        <p>
+            <strong>Artificial Intelligence</strong> work in <strong>Python</strong> covering text and image
+            classification and data workflows.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- Footer with contact links, small copyright, and back to top link -->
+    <footer id="contact">
+        <h2>Contact</h2>
+        <ul>
+            <li>Email: <a href="mailto:fk.abuazab@std.alaqsa.edu.ps">fk.abuazab@std.alaqsa.edu.ps</a></li>
+            <li>GitHub: <a href="https://github.com/FatimaAbuAzab" target="_blank">github.com/FatimaAbuAzab</a></li>
+        </ul>
+        <p><small>Copyright &copy; 2026 Fatima Abu Azab</small></p>
+        <p><a href="#top">Back to Top</a></p>
+    </footer>
+
+</body>
+</html>
